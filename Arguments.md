@@ -1,6 +1,4 @@
-WIP doc
-
-# Extra arguments
+# (WIP) Extra arguments
 
 Extra arguments are common for encoding and decoding
 

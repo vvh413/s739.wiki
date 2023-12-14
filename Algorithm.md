@@ -1,6 +1,4 @@
-WIP doc
-
-# Algorithm
+# (WIP) Algorithm
 
 Basically s739 uses LSB algorithm with some additional modifications. For JPEG container it is JSTEG algorithm, but actually it is the same LSB on JPEG DCT coefficients.
 
